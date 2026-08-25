@@ -1,0 +1,11 @@
+/* Rule for all headers */
+h1, h2, h3, h4, h5, h6 {
+    font-weight: normal;   /* normal font */
+    font-size: 150%;       /* size 150% */
+}
+
+/* Rule for all paragraphs */
+p {
+    font-family: Arial;    /* Arial font */
+    font-weight: bold;     /* bold style */
+}

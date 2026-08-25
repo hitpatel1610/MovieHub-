@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Bootstrap Typography Example</title>
+
+<!-- Bootstrap CSS -->
+<link rel="stylesheet"
+href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+
+</head>
+<body>
+
+<div class="container mt-3">
+
+    <!-- Heading -->
+    <p>This content is within tag</p>
+
+    <p class="font-weight-bold">This content is within tag</p>
+
+    <p class="font-italic">
+        This content is within tag and is rendered as italics
+    </p>
+
+    <!-- Alignment -->
+    <p class="text-left">Left aligned text.</p>
+
+    <p class="text-center">Center aligned text.</p>
+
+    <p class="text-right">Right aligned text.</p>
+
+    <!-- Text colors -->
+    <p class="text-muted">This content is muted</p>
+
+    <p class="text-primary">
+        This content carries a primary class
+    </p>
+
+    <p class="text-success">
+        This content carries a success class
+    </p>
+
+    <p class="text-info">
+        This content carries a info class
+    </p>
+
+    <p class="text-warning">
+        This content carries a warning class
+    </p>
+
+    <p class="text-danger">
+        This content carries a danger class
+    </p>
+
+</div>
+
+<div class="container mt-3">
+
+    <h2>Bootstrap Alerts Example</h2>
+
+    <!-- Success Alert -->
+    <div class="alert alert-success">
+        This is a success alert!
+    </div>
+
+    <!-- Info Alert -->
+    <div class="alert alert-info">
+        This is an info alert!
+    </div>
+
+    <!-- Warning Alert -->
+    <div class="alert alert-warning">
+        This is a warning alert!
+    </div>
+
+    <!-- Danger Alert -->
+    <div class="alert alert-danger">
+        This is a danger alert!
+    </div>
+
+    <!-- Primary Alert -->
+    <div class="alert alert-primary">
+        This is a primary alert!
+    </div>
+
+    <!-- Secondary Alert -->
+    <div class="alert alert-secondary">
+        This is a secondary alert!
+    </div>
+
+    <!-- Dark Alert -->
+    <div class="alert alert-dark">
+        This is a dark alert!
+    </div>
+
+</div>
+
+<div class="container mt-3">
+
+<h4>Design using Bootstrap Flex</h4>
+
+<!-- First Row -->
+<div class="d-flex bg-secondary">
+    <div class="p-2 bg-info text-dark">Flex item 1</div>
+    <div class="p-2 bg-warning text-dark">Flex item 2</div>
+    <div class="p-2 bg-primary text-dark">Flex item 3</div>
+</div>
+
+<br>
+
+<!-- Second Row (reverse) -->
+<div class="d-flex flex-row-reverse bg-secondary">
+    <div class="p-2 bg-info text-dark">Flex item 1</div>
+    <div class="p-2 bg-warning text-dark">Flex item 2</div>
+    <div class="p-2 bg-primary text-dark">Flex item 3</div>
+</div>
+
+</div>
+
+<div class="container mt-3">
+
+<h2>Form Validation</h2>
+<p>Try to submit the form.</p>
+
+<form class="was-validated">
+
+<div class="mb-3">
+<label>Username:</label>
+<input type="text" class="form-control" placeholder="Enter username" required>
+<div class="invalid-feedback">
+Please fill out this field.
+</div>
+</div>
+
+<div class="mb-3">
+<label>Password:</label>
+<input type="password" class="form-control" placeholder="Enter password" required>
+<div class="invalid-feedback">
+Please fill out this field.
+</div>
+</div>
+
+<div class="form-check mb-3">
+<input class="form-check-input" type="checkbox" required>
+<label class="form-check-label">
+I agree on blabla.
+</label>
+<div class="invalid-feedback">
+Check this checkbox to continue.
+</div>
+</div>
+
+<button type="submit" class="btn btn-primary">Submit</button>
+
+</form>
+
+</div>
+
+<!-- Validation Script -->
+<!-- <script>
+(() => {
+  'use strict'
+  const forms = document.querySelectorAll('.needs-validation')
+  Array.from(forms).forEach(form => {
+    form.addEventListener('submit', event => {
+      if (!form.checkValidity()) {
+        event.preventDefault()
+        event.stopPropagation()
+      }
+      form.classList.add('was-validated')
+    }, false)
+  })
+})();
+</script> -->
+
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login Form Validation</title>
+
+<script>
+
+function validateForm()
+{
+    let username = document.getElementById("username").value;
+    let password = document.getElementById("password").value;
+
+    // Check blank fields
+    if(username == "" || password == "")
+    {
+        alert("Username and Password cannot be blank");
+        return false;
+    }
+
+    // Check username first character
+    let firstChar = username.charAt(0);
+
+    if(firstChar == '_' || firstChar == '@' || !isNaN(firstChar))
+    {
+        alert("Username should not start with _, @ or number");
+        return false;
+    }
+
+    // Check password length
+    if(password.length < 6 || password.length > 12)
+    {
+        alert("Password length must be between 6 and 12 characters");
+        return false;
+    }
+
+    alert("Login Successful!");
+    return true;
+}
+
+</script>
+
+</head>
+<body>
+
+<h2>Login Form</h2>
+
+<form onsubmit="return validateForm()">
+
+Username:
+<input type="text" id="username"><br><br>
+
+Password:
+<input type="password" id="password"><br><br>
+
+<input type="submit" value="Login">
+
+</form>
+
+</body>
+</html>
